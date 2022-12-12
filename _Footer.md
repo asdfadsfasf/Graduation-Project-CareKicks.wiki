@@ -1,1 +1,1 @@
-dd
+https://nanyoungkim.tistory.com/12 안드로이드 스튜디오 기초
